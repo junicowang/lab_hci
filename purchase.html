@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purchase - GameStoB</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">Game<span>StoB</span></a>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="catalog.html">Products</a></li>
+                    <li><a href="purchase.html" class="active">Purchase</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="locations.html">Locations</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title text-center">Complete Your <span>Purchase</span></h2>
+                <p class="section-subtitle text-center">Enter your payment details below to finalize your order.</p>
+
+                <!--
+                    5 KINDS OF FORM COMPONENTS:
+                    1. Text Input (fullName, email, cardNumber, cvv, expiryYear)
+                    2. Select / Dropdown (paymentMethod, expiryMonth)
+                    3. Textarea (address)
+                    4. Number Input (expiryYear uses type="text" for validation, but cvv concept)
+                    5. Checkbox (agreeTerms)
+
+                    5 KINDS OF VALIDATION (in script.js, NO regex):
+                    1. Empty field / required check
+                    2. String length check (min/max)
+                    3. Numeric-only check (char by char using charCode)
+                    4. Select option check (must choose non-empty)
+                    5. Checkbox checked check
+                -->
+
+                <div class="form-wrapper">
+                    <div id="orderSummary" class="order-summary"></div>
+                    <form id="purchaseForm" novalidate>
+
+                        <!-- Personal Information -->
+                        <h3 class="form-section-title">Personal Information</h3>
+
+                        <!-- Component 1: Text Input -->
+                        <div class="form-group">
+                            <label for="fullName">Full Name <span class="required">*</span></label>
+                            <input type="text" id="fullName" class="form-control" placeholder="Enter your full name">
+                            <div class="error-message" id="fullNameError"></div>
+                        </div>
+
+                        <!-- Component 1: Text Input (email) -->
+                        <div class="form-group">
+                            <label for="email">Email Address <span class="required">*</span></label>
+                            <input type="text" id="email" class="form-control" placeholder="example@email.com">
+                            <div class="error-message" id="emailError"></div>
+                        </div>
+
+                        <!-- Component 3: Textarea -->
+                        <div class="form-group">
+                            <label for="address">Billing Address <span class="required">*</span></label>
+                            <textarea id="address" class="form-control" placeholder="Enter your full billing address" rows="3"></textarea>
+                            <div class="error-message" id="addressError"></div>
+                        </div>
+
+                        <!-- Payment Details -->
+                        <h3 class="form-section-title">Payment Details</h3>
+
+                        <!-- Component 2: Select / Dropdown -->
+                        <div class="form-group">
+                            <label for="paymentMethod">Payment Method <span class="required">*</span></label>
+                            <select id="paymentMethod" class="form-control">
+                                <option value="">-- Select Payment Method --</option>
+                                <option value="visa">Visa</option>
+                                <option value="mastercard">Mastercard</option>
+                                <option value="kredit">Kredit Card</option>
+                                <option value="debit">Debit Card</option>
+                            </select>
+                            <div class="error-message" id="paymentMethodError"></div>
+                        </div>
+
+                        <!-- Component 1: Text Input (card number) -->
+                        <div class="form-group">
+                            <label for="cardNumber">Card Number <span class="required">*</span></label>
+                            <input type="text" id="cardNumber" class="form-control" placeholder="1234567890123456" maxlength="16">
+                            <div class="error-message" id="cardNumberError"></div>
+                        </div>
+
+                        <div class="form-row">
+                            <!-- Component 2: Select (expiry month) -->
+                            <div class="form-group">
+                                <label for="expiryMonth">Expiry Month <span class="required">*</span></label>
+                                <select id="expiryMonth" class="form-control">
+                                    <option value="">-- Month --</option>
+                                    <option value="01">01 - January</option>
+                                    <option value="02">02 - February</option>
+                                    <option value="03">03 - March</option>
+                                    <option value="04">04 - April</option>
+                                    <option value="05">05 - May</option>
+                                    <option value="06">06 - June</option>
+                                    <option value="07">07 - July</option>
+                                    <option value="08">08 - August</option>
+                                    <option value="09">09 - September</option>
+                                    <option value="10">10 - October</option>
+                                    <option value="11">11 - November</option>
+                                    <option value="12">12 - December</option>
+                                </select>
+                                <div class="error-message" id="expiryMonthError"></div>
+                            </div>
+
+                            <!-- Component 4: Text Input used as numeric year field -->
+                            <div class="form-group">
+                                <label for="expiryYear">Expiry Year <span class="required">*</span></label>
+                                <input type="text" id="expiryYear" class="form-control" placeholder="2026" maxlength="4">
+                                <div class="error-message" id="expiryYearError"></div>
+                            </div>
+                        </div>
+
+                        <!-- Component 1: Text Input (CVV) -->
+                        <div class="form-group">
+                            <label for="cvv">CVV <span class="required">*</span></label>
+                            <input type="text" id="cvv" class="form-control" placeholder="123" maxlength="4" style="max-width: 160px;">
+                            <div class="error-message" id="cvvError"></div>
+                        </div>
+
+                        <!-- Component 5: Checkbox -->
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="agreeTerms">
+                                <label for="agreeTerms">I agree to the <a href="#">Terms and Conditions</a> and <a href="#">Privacy Policy</a> of GameStoB. <span class="required">*</span></label>
+                            </div>
+                            <div class="error-message" id="agreeTermsError"></div>
+                        </div>
+
+                        <div class="mt-20">
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Payment</button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">Game<span>StoB</span></div>
+                    <p>Your ultimate destination for authentic game keys, new releases, DLCs, and physical game retail since 2015.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalog.html">Products</a></li>
+                        <li><a href="purchase.html">Purchase</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="locations.html">Locations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2025 GameStoB. All rights reserved.</span>
+                <span>Designed for academic purposes.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

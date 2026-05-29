@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameStoB - Your Ultimate Game Destination</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">Game<span>StoB</span></a>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="catalog.html">Products</a></li>
+                    <li><a href="purchase.html">Purchase</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="locations.html">Locations</a></li>
+                    <li><a href="purchase.html" class="nav-cart" id="navCart">&#128722; Cart (<span id="cartCount">0</span>)</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section (Sale Banner) -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">Summer Sale - Up to 70% Off</div>
+                    <h1 class="hero-title">Level Up Your<br><span>Game Library</span></h1>
+                    <p class="hero-desc">Discover thousands of authentic game keys, new releases, and exclusive DLCs. From AAA blockbusters to indie gems, your next adventure starts here.</p>
+                    <a href="catalog.html" class="btn btn-primary">Browse Catalog</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Game Releases -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Latest <span>Releases</span></h2>
+                <p class="section-subtitle">The newest titles fresh off the shelf, ready for you to play.</p>
+
+                <div class="game-grid">
+                    <!-- 7 - Action: Pragmata -->
+                    <div class="game-card" data-genre="action">
+                        <div class="game-card-img">
+                            <img src="assets/pragmata.jpg" alt="Pragmata" onerror="this.style.display='none';this.parentElement.textContent='Game Image'">
+                        </div>
+                        <div class="game-card-body">
+                            <div class="game-card-genre">Action</div>
+                            <h3 class="game-card-title">Pragmata</h3>
+                            <p class="game-card-platform">PS5, Xbox Series X/S, PC</p>
+                            <div class="game-card-footer">
+                                <span class="game-card-price">$69.99</span>
+                                <span class="tag tag-new">New</span>
+                            </div>
+                        </div>
+                        <div class="game-card-qty">          
+                            <button class="qty-btn qty-minus">-</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus">+</button>
+                            <button class="btn btn-primary qty-add">Add</button>
+                        </div>
+                    </div>
+                    <!-- 34 - Open World: GTA VI -->
+                    <div class="game-card" data-genre="open-world">
+                        <div class="game-card-img">
+                            <img src="assets/gta6.jpg" alt="Grand Theft Auto VI" onerror="this.style.display='none';this.parentElement.textContent='Game Image'">
+                        </div>
+                        <div class="game-card-body">
+                            <div class="game-card-genre">Open World</div>
+                            <h3 class="game-card-title">Grand Theft Auto VI</h3>
+                            <p class="game-card-platform">PS5, Xbox Series X/S</p>
+                            <div class="game-card-footer">
+                                <span class="game-card-price">$79.99</span>
+                                <span class="tag tag-new">New</span>
+                            </div>
+                        </div>
+                        <div class="game-card-qty">          
+                            <button class="qty-btn qty-minus">-</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus">+</button>
+                            <button class="btn btn-primary qty-add">Add</button>
+                        </div>
+                    </div>
+                    <!-- 37 - Open World: Ghost of Yotei -->
+                    <div class="game-card" data-genre="open-world">
+                        <div class="game-card-img">
+                            <img src="assets/goy.jpg" alt="Ghost of Yōtei" onerror="this.style.display='none';this.parentElement.textContent='Game Image'">
+                        </div>
+                        <div class="game-card-body">
+                            <div class="game-card-genre">Open World</div>
+                            <h3 class="game-card-title">Ghost of Yōtei</h3>
+                            <p class="game-card-platform">PS5</p>
+                            <div class="game-card-footer">
+                                <span class="game-card-price">$69.99</span>
+                                <span class="tag tag-new">New</span>
+                            </div>
+                        </div>
+                        <div class="game-card-qty">          
+                            <button class="qty-btn qty-minus">-</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus">+</button>
+                            <button class="btn btn-primary qty-add">Add</button>
+                        </div>
+                    </div>
+                    <!-- 44 - Horror: Resident Evil Requiem -->
+                    <div class="game-card" data-genre="horror">
+                        <div class="game-card-img">
+                            <img src="assets/rerequiem.jpg" alt="Resident Evil Requiem" onerror="this.style.display='none';this.parentElement.textContent='Game Image'">
+                        </div>
+                        <div class="game-card-body">
+                            <div class="game-card-genre">Horror / Survival</div>
+                            <h3 class="game-card-title">Resident Evil Requiem</h3>
+                            <p class="game-card-platform">PS5, Xbox Series X/S, PC</p>
+                            <div class="game-card-footer">
+                                <span class="game-card-price">$69.99</span>
+                                <span class="tag tag-new">New</span>
+                            </div>
+                        </div>
+                        <div class="game-card-qty">          
+                            <button class="qty-btn qty-minus">-</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus">+</button>
+                            <button class="btn btn-primary qty-add">Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Best Selling Titles -->
+        <section class="section" style="background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);">
+            <div class="container">
+                <h2 class="section-title">Best <span>Sellers</span></h2>
+                <p class="section-subtitle">Top-selling titles loved by millions of gamers worldwide.</p>
+
+                <div class="game-grid">
+                    <!-- 1 - Action: GTA V -->
+                    <div class="game-card" data-genre="action">
+                        <div class="game-card-img">
+                            <img src="assets/gta-v.jpg" alt="Grand Theft Auto V" onerror="this.style.display='none';this.parentElement.textContent='Game Image'">
+                        </div>
+                        <div class="game-card-body">
+                            <div class="game-card-genre">Action</div>
+                            <h3 class="game-card-title">Grand Theft Auto V</h3>
+                            <p class="game-card-platform">PS4, PS5, Xbox One, Xbox Series X/S, PC</p>
+                            <div class="game-card-footer">
+                                <span class="game-card-price sale">$8.99 <span class="original">$29.99</span></span>
+                                <span class="tag tag-sale">-70%</span>
+                            </div>
+                        </div>
+                        <div class="game-card-qty">          
+                            <button class="qty-btn qty-minus">-</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus">+</button>
+                            <button class="btn btn-primary qty-add">Add</button>
+                        </div>
+                    </div>
+                    <!-- 35 - Open World: RDR2 -->
+                    <div class="game-card" data-genre="open-world">
+                        <div class="game-card-img">
+                            <img src="assets/rdr2.jpg" alt="Red Dead Redemption 2" onerror="this.style.display='none';this.parentElement.textContent='Game Image'">
+                        </div>
+                        <div class="game-card-body">
+                            <div class="game-card-genre">Open World</div>
+                            <h3 class="game-card-title">Red Dead Redemption 2</h3>
+                            <p class="game-card-platform">PS4, Xbox One, PC</p>
+                            <div class="game-card-footer">
+                                <span class="game-card-price sale">$11.99 <span class="original">$59.99</span></span>
+                                <span class="tag tag-sale">-80%</span>
+                            </div>
+                        </div>
+                        <div class="game-card-qty">          
+                            <button class="qty-btn qty-minus">-</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus">+</button>
+                            <button class="btn btn-primary qty-add">Add</button>
+                        </div>
+                    </div>
+                    <!-- 8 - RPG: Elden Ring -->
+                    <div class="game-card" data-genre="rpg">
+                        <div class="game-card-img">
+                            <img src="assets/eldenring.jpg" alt="Elden Ring" onerror="this.style.display='none';this.parentElement.textContent='Game Image'">
+                        </div>
+                        <div class="game-card-body">
+                            <div class="game-card-genre">RPG</div>
+                            <h3 class="game-card-title">Elden Ring</h3>
+                            <p class="game-card-platform">PS4, PS5, Xbox One, Xbox Series X/S, PC</p>
+                            <div class="game-card-footer">
+                                <span class="game-card-price sale">$29.99 <span class="original">$59.99</span></span>
+                                <span class="tag tag-sale">-50%</span>
+                            </div>
+                        </div>
+                        <div class="game-card-qty">          
+                            <button class="qty-btn qty-minus">-</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus">+</button>
+                            <button class="btn btn-primary qty-add">Add</button>
+                        </div>
+                    </div>
+                    <!-- 39 - Sports: EA Sports FC 25 -->
+                    <div class="game-card" data-genre="sports">
+                        <div class="game-card-img">
+                            <img src="assets/eafc25.jpg" alt="EA Sports FC 25" onerror="this.style.display='none';this.parentElement.textContent='Game Image'">
+                        </div>
+                        <div class="game-card-body">
+                            <div class="game-card-genre">Sports</div>
+                            <h3 class="game-card-title">EA Sports FC 25</h3>
+                            <p class="game-card-platform">PS4, PS5, Xbox One, Xbox Series X/S, Switch, PC</p>
+                            <div class="game-card-footer">
+                                <span class="game-card-price sale">$23.99 <span class="original">$69.99</span></span>
+                                <span class="tag tag-sale">-66%</span>
+                            </div>
+                        </div>
+                        <div class="game-card-qty">          
+                            <button class="qty-btn qty-minus">-</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus">+</button>
+                            <button class="btn btn-primary qty-add">Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newly Released DLCs -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">New <span>DLCs</span></h2>
+                <p class="section-subtitle">Expand your favorite games with the latest downloadable content.</p>
+
+                <div class="dlc-grid">
+                    <!-- DLC 1 -->
+                    <div class="dlc-card">
+                        <div class="dlc-card-header">
+                            <span class="dlc-card-game">Elden Ring</span>
+                            <span class="tag tag-dlc">DLC</span>
+                        </div>
+                        <h3 class="dlc-card-title">Shadow of the Erdtree</h3>
+                        <p class="dlc-card-desc">A massive expansion that opens a new realm filled with bosses, secrets, and the story of Miquella.</p>
+                        <span class="dlc-card-price">$39.99</span>
+                        <div class="dlc-card-qty">          
+                            <button class="qty-btn qty-minus">-</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus">+</button>
+                            <button class="btn btn-primary qty-add">Add</button>
+                        </div>
+                    </div>
+                    <!-- DLC 2 -->
+                    <div class="dlc-card">
+                        <div class="dlc-card-header">
+                            <span class="dlc-card-game">Cyberpunk 2077</span>
+                            <span class="tag tag-dlc">DLC</span>
+                        </div>
+                        <h3 class="dlc-card-title">Phantom Liberty</h3>
+                        <p class="dlc-card-desc">A spy-thriller expansion set in Dogtown where V takes on a dangerous mission involving the NUS President.</p>
+                        <span class="dlc-card-price">$29.99</span>
+                        <div class="dlc-card-qty">          
+                            <button class="qty-btn qty-minus">-</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus">+</button>
+                            <button class="btn btn-primary qty-add">Add</button>
+                        </div>
+                    </div>
+                    <!-- DLC 3 -->
+                    <div class="dlc-card">
+                        <div class="dlc-card-header">
+                            <span class="dlc-card-game">Diablo IV</span>
+                            <span class="tag tag-dlc">DLC</span>
+                        </div>
+                        <h3 class="dlc-card-title">Vessel of Hatred</h3>
+                        <p class="dlc-card-desc">The expansion continues Mephisto’s storyline, adds the Nahantu region, and introduces the Spiritborn class.</p>
+                        <span class="dlc-card-price">$39.99</span>
+                        <div class="dlc-card-qty">          
+                            <button class="qty-btn qty-minus">-</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus">+</button>
+                            <button class="btn btn-primary qty-add">Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">Game<span>StoB</span></div>
+                    <p>Your ultimate destination for authentic game keys, new releases, DLCs, and physical game retail since 2015.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalog.html">Products</a></li>
+                        <li><a href="purchase.html">Purchase</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="locations.html">Locations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2025 GameStoB. All rights reserved.</span>
+                <span>Designed for academic purposes.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
